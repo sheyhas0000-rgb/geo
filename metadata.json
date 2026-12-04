@@ -1,0 +1,6 @@
+{
+  "name": "AFRIKA — GEOGRAFIYA OLAMI",
+  "description": "7-sinf O‘zbekiston maktablari uchun Afrika qit'asi bo‘yicha interaktiv geografiya ta'lim platformasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
